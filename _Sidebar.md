@@ -1,0 +1,9 @@
+ - Home
+ - Projects
+    - Lab 1
+    - Lab 2
+ - Labs
+ - Events
+    - Events we host
+    - Events we attend
+ - FAQ
