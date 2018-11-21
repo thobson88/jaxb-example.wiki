@@ -1,4 +1,4 @@
- - Home
+ - [Home](https://github.com/thobson88/jaxb-example/wiki)
  - Projects
     - [Lab 1](https://github.com/thobson88/jaxb-example/wiki/Lab-1)
     - Lab 2
