@@ -1,6 +1,6 @@
  - Home
  - Projects
-    - Lab 1
+    - [Lab 1](https://github.com/thobson88/jaxb-example/wiki/Lab-1)
     - Lab 2
  - Labs
  - Events
